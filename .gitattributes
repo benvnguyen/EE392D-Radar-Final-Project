@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.grc text
+*.m   text
+*.py  text
+*.md  text
+
+*.dat binary
+*.mat binary
+*.png binary
+*.jpg binary
+*.mp4 binary

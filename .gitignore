@@ -1,0 +1,34 @@
+# Raw IQ captures and MATLAB intermediates (not tracked; see docs/data-format.md)
+data/
+*.dat
+*.mat
+*.wav
+
+# Generated figures and video
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# GNU Radio emits these from the .grc flowgraphs; regenerate with grcc
+acquisition/*.py
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
